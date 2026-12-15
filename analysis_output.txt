@@ -1,0 +1,18 @@
+Purchases without a value page: 370
+
+Conversion by visitor type, full vs deduplicated:
+sessions
+         VisitorType      n  conv_pct
+0  Returning_Visitor  10551     13.93
+1        New_Visitor   1694     24.91
+2              Other     85     18.82
+sessions_dedup
+         VisitorType      n  conv_pct
+0  Returning_Visitor  10431     14.09
+1        New_Visitor   1693     24.93
+2              Other     81     19.75
+
+New 0.2491 vs Returning 0.1393
+z=11.61, p=3.87e-31, 95% CI of difference: [0.0882, 0.1314]
+
+Charts saved in ./charts
